@@ -12,10 +12,12 @@ It works with both new and old Reddit, and looks inside Reddit's shadow DOM. Pos
 
 Install / update: https://timmul-sudo.github.io/reddit-no-spam/reddit-no-spam.user.js
 
-## Reddit No Trump
+## Reddit No MAGA
 
-A separate script that hides posts about Donald Trump in feeds, subreddits and search. It checks the title, flair, subreddit name and link address, and hides a post on its body text only if he is mentioned twice or more. It ignores trumpets, trump cards, the verb "trumps" and Judd Trump. A post you open yourself stays visible.
+A separate script (it replaces Reddit No Trump) that hides posts about Trump, his administration, allied politicians and media figures, and signature policies. It checks the title, flair, subreddit name and link address, and hides a post on its body text only if there are two or more mentions. A post you open yourself stays visible.
 
-Tampermonkey's menu has an on/off switch, an extra switch for MAGA, Mar-a-Lago and Truth Social posts (off), and a count of what was hidden.
+It tries to leave lookalikes alone: Judd Trump, trump cards, energy tariffs, Dogecoin, Vance Joy, and people who share a politician's name.
 
-Install / update: https://timmul-sudo.github.io/reddit-no-spam/reddit-no-trump.user.js
+Tampermonkey's menu has switches for the whole filter, for policies, and for Musk, Rogan and Thiel (all on), a box for your own names or words, and a count of what was hidden. The names and policies are lists near the top of the script.
+
+Install / update: https://timmul-sudo.github.io/reddit-no-spam/reddit-no-maga.user.js
